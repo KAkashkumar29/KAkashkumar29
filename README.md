@@ -1,6 +1,6 @@
 # 💫 About Me:
 🔭 I’m currently working on Selenium Automation Frameworks using Java, TestNG, Maven, and Page Object Model<br><br>🤝 I’m looking to collaborate on Open Source QA Automation, Selenium, API Testing, and Java Projects<br><br>🛠️ I’m looking for help with Advanced Test Automation Frameworks, CI/CD using Jenkins, Selenium Grid, and SDET Best Practices<br><br>🌱 I’m currently learning Selenium WebDriver, TestNG, Maven, Page Object Model (POM), Selenium Grid, Jenkins, Git, Data-Driven Frameworks, API Testing, SQL, and Core Java<br><br>💬 Ask me about Manual Testing, Selenium Automation, API Testing, SQL, Core Java, TestNG, Agile, STLC, and SDLC<br><br>⚡ Fun fact: I transitioned from Civil Engineering to Software Testing and enjoy building automation solutions that reduce repetitive manual testing. 
- 
+
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/linkedin.com/in/kakashkumar) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/https://x.com/KumarAkash67818) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:akashleop29@gmail.com) 
